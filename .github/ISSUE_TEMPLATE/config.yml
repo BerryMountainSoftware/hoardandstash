@@ -1,0 +1,2 @@
+# Every request goes through a form, so each issue gets the labels the triage expects.
+blank_issues_enabled: false

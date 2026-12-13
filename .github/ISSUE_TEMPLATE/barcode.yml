@@ -1,0 +1,27 @@
+# Public issue form. The Hoard & Stash app links here with ?template=barcode.yml&title=…&details=…&barcodes=…
+# (the app's CI checks these forms). Field ids "details" and "barcodes" are part of that link: don't rename them.
+# Labels match the in-app request form.
+name: Missing barcodes
+description: Barcodes the app could not find.
+title: "[Missing barcodes] "
+labels: ["request", "missing-barcode", "untrusted-input", "needs-triage", "kind:barcode"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything here is public.** Don't include your email, address or anything personal.
+        Prefer to ask privately? Use **More > Send a request** in the Hoard & Stash app instead. Every request is reviewed before anything changes.
+  - type: textarea
+    id: barcodes
+    attributes:
+      label: Barcodes
+      description: "One per line, with the paint it is on if you know it (brand / line / code / name)."
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else
+      description: "Optional: where you bought it, bottle size."
+    validations:
+      required: false

@@ -1,0 +1,34 @@
+# Public issue form. The Hoard & Stash app links here with ?template=fix.yml&title=…&details=…
+# (the app's CI checks these forms). Field ids "details" are part of that link: don't rename them.
+# Labels match the in-app request form.
+name: Wrong paint data
+description: Report a wrong name, code, color, barcode or line.
+title: "[Wrong paint data] "
+labels: ["request", "untrusted-input", "needs-triage", "kind:fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything here is public.** Don't include your email, address or anything personal.
+        Prefer to ask privately? Use **More > Send a request** in the Hoard & Stash app instead. Every request is reviewed before anything changes.
+  - type: input
+    id: paint
+    attributes:
+      label: Paint
+      placeholder: "Brand / line / code / name as the app shows it"
+    validations:
+      required: false
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      placeholder: "Link or photo that shows the right value"
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong
+      description: "What the app shows and what it should be."
+    validations:
+      required: true

@@ -1,0 +1,34 @@
+# Public issue form. The Hoard & Stash app links here with ?template=store.yml&title=…&details=…
+# (the app's CI checks these forms). Field ids "details" are part of that link: don't rename them.
+# Labels match the in-app request form.
+name: New store
+description: Ask for a store to be added to price lists.
+title: "[New store] "
+labels: ["request", "untrusted-input", "needs-triage", "kind:store"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything here is public.** Don't include your email, address or anything personal.
+        Prefer to ask privately? Use **More > Send a request** in the Hoard & Stash app instead. Every request is reviewed before anything changes.
+  - type: input
+    id: store
+    attributes:
+      label: Store name
+      placeholder: "e.g. Jerry's Artarama"
+    validations:
+      required: false
+  - type: input
+    id: url
+    attributes:
+      label: Store website
+      placeholder: "https://…"
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: More about the store
+      description: "Does it ship to the US? Which paint brands does it sell?"
+    validations:
+      required: false

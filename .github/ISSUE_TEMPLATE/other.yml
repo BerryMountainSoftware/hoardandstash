@@ -1,0 +1,20 @@
+# Public issue form. The Hoard & Stash app links here with ?template=other.yml&title=…&details=…
+# (the app's CI checks these forms). Field ids "details" are part of that link: don't rename them.
+# Labels match the in-app request form.
+name: Something else
+description: Anything that isn't covered above.
+title: "[Something else] "
+labels: ["request", "untrusted-input", "needs-triage", "kind:other"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything here is public.** Don't include your email, address or anything personal.
+        Prefer to ask privately? Use **More > Send a request** in the Hoard & Stash app instead. Every request is reviewed before anything changes.
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: ""
+    validations:
+      required: true
