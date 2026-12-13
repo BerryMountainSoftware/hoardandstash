@@ -7,3 +7,5 @@ Ask for a store, a paint or line, missing barcodes, a data fix, a new category o
 To ask privately, use **More > Send a request** in the app.
 
 Every request is reviewed before anything changes. The app's code lives in a private repository; this one holds only the public request forms.
+
+The Hoard & Stash app and website (hoardandstash.com) are run by Berry Mountain Software LLC, an Alabama limited liability company, doing business as Hoard & Stash.
